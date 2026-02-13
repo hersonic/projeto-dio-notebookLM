@@ -1,6 +1,7 @@
-📘 Projeto: Caderno Temático no NotebookLM sobre Finanças Introdutórias
+**📘 Projeto: Caderno Temático no NotebookLM sobre Finanças Introdutórias**
 🔗 Acesso ao caderno: https://notebooklm.google.com/notebook/be92848f-d424-4581-bbd2-5a9de86dff93
-🎯 Objetivo do Desafio
+
+**🎯 Objetivo do Desafio**
 Criar um caderno temático no NotebookLM reunindo 3 a 5 fontes abertas (textos ou PDFs) sobre um tema introdutório de finanças. A partir desse material, o estudante organiza um processo de estudo apoiado por IA.
 
 🧩 Etapas do Projeto
